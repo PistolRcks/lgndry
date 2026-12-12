@@ -6,7 +6,7 @@ terms are included below.
 
 ---
 
-1. https://github.com/oganm/dice_syntax_gd/
+1. https://github.com/oganm/dice_syntax_gd/ (`addons/dice_syntax`)
 
 MIT License
 
