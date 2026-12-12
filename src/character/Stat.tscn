@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cknrcry4dnyns"]
+
+[ext_resource type="Script" uid="uid://bt887fjwrxmnf" path="res://src/character/stat.gd" id="1_ra0x5"]
+
+[node name="Stat" type="Node" unique_id=2074177152]
+script = ExtResource("1_ra0x5")
+id = null
+stat_name = null
+formula = null
